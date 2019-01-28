@@ -1,4 +1,4 @@
-# Comparing the Procedural and Object Oriented Paradigms
+# Comparacion de los Paradigmas Procedural y Orientado a Objetos
 
 ## Introduccion
 En esta seccion lo que espero encontrar es:
