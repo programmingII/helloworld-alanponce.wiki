@@ -10,16 +10,16 @@ En esta seccion lo que espero encontrar es:
 En esta parte lo que se debe realizar y plasmar es:
 - Revision de documentacion formal sobre la descripcion de cada uno de los paradigmas:
    - Procedural
-      - Origenes
-      - Antecedentes
+      - Origenes y/o Antecedentes
       - Creadores
-      - Lenguages   
+      - Lenguajes de programacion   
+      - Ejemplos
 
    - Orientada a Objetos   
-      - Origenes    
-      - Antecedentes   
-      - Creadores   
-      - Lenguages   
+      - Origenes y/o Antecedentes
+      - Creadores
+      - Lenguajes de programacion   
+      - Ejemplos   
 
 ## Comparacion de Paradigmas 
 En esta seccion se debe hacer un cuadro comparativo de las ventajas y desventajas de cada paradigma
