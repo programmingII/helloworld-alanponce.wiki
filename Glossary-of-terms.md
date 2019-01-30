@@ -6,7 +6,8 @@ Java Byte Code is the language to which Java source is compiled and the Java Vir
 
 Bytecode is the compiled format for Java programs. Once a Java program has been converted to bytecode, it can be transferred across a network and executed by Java Virtual Machine (JVM). Bytecode files generally have a .class extension. It is not normally necessary for a Java programmer to know byte code, but it can be useful. 
 
-[What is Middleware?](https://web.archive.org/web/20120629211518/http://www.middleware.org/whatis.html)
+[What is Middleware?](https://web.archive.org/web/20120629211518/http://www.middleware.org/whatis.html)   
+
 Middleware is computer software that provides services to software applications beyond those available from the operating system. It can be described as "software glue".[1]
 
 Middleware makes it easier for software developers to implement communication and input/output, so they can focus on the specific purpose of their application. It gained popularity in the 1980s as a solution to the problem of how to link newer applications to older legacy systems, although the term had been in use since 1968.[2]
